@@ -1,0 +1,59 @@
+  *{
+            margin: 0;
+            padding: 0;
+
+        }
+        h1.title{
+            background-color: black;
+            color: beige;
+            padding: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        form{
+            margin: 10px;
+            padding: 10px;
+            border: 1px solid #333;
+            border-radius: 20px;
+            display: flex;
+        }
+        form input{
+            padding: 5px;
+            border: none;
+            outline: none;
+            flex: 1;
+        }
+        form button{
+            padding: 5px 10px;
+            background-color: blue;
+            color: beige;
+            border: none;
+            border-radius: 7px;
+        }
+        form button:hover{
+            background-color: blueviolet;
+            cursor: pointer;
+        }
+        div.lista{
+            margin-top: 10px;
+            padding: 5px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        div.item{
+            padding: 10px;
+            text-align: center;
+            width: 200px;
+            border: 2px solid #333;
+            margin: 5px;
+            border-radius: 5px;
+        }
+        div.item hover{
+            background-color: #333;
+            cursor: pointer;
+        }
+        div.item img{
+            width: 100%;
+        }
